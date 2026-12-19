@@ -2,33 +2,33 @@ class Aliae < Formula
   desc "Cross shell and platform alias management"
   homepage "https://aliae.dev"
   license "MIT"
-  version "3.4.0"
+  version "3.4.1"
   head "https://github.com/trajano/aliae.git", branch: "master"
   depends_on "go" => :build
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/trajano/aliae/releases/download/v3.4.0/aliae-darwin-arm64"
-      sha256 "83b9372bf910fc30533e3e6201b3789d5a7b363608e20d2f4a4be3e5a3b5300d"
+      url "https://github.com/trajano/aliae/releases/download/v3.4.1/aliae-darwin-arm64"
+      sha256 "8dc3efa038d5147adb10ddfb06d26e9256f2fe09e1a62f904629bbf3ef0eeb20"
     else
-      url "https://github.com/trajano/aliae/releases/download/v3.4.0/aliae-darwin-amd64"
-      sha256 "3a63352d20bbc7a9c66dd2613d867a9bb96db6b5c287c27bca625a972bebe4d0"
+      url "https://github.com/trajano/aliae/releases/download/v3.4.1/aliae-darwin-amd64"
+      sha256 "87b04578ce27317921918980794427ddcb51335946dbf590f52724f906d968c2"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/trajano/aliae/releases/download/v3.4.0/aliae-linux-arm64"
-      sha256 "08352783ee4dbe96d6573ee9eebc1fa42a3ef81fff9ae2f6b8af84f1ac13a3a5"
+      url "https://github.com/trajano/aliae/releases/download/v3.4.1/aliae-linux-arm64"
+      sha256 "6492b2fb77b69c553a57e0ee1e46863c55448edaba51f983348970dd878f7b00"
     else
-      url "https://github.com/trajano/aliae/releases/download/v3.4.0/aliae-linux-amd64"
-      sha256 "26f43a63d21c8a8be1bc243f78e019551ec509c04230f1f9504be2292a1ac12f"
+      url "https://github.com/trajano/aliae/releases/download/v3.4.1/aliae-linux-amd64"
+      sha256 "a9c9cd5b8d0a1ced659dba23b166a0ff2902a23d474ea1f5bd5facbce601677b"
     end
   end
 
   resource "source" do
-    url "https://github.com/trajano/aliae/archive/refs/tags/v3.4.0.tar.gz"
-    sha256 "af77c7fb3faaec1d6c763878f78123b442e2ec22f158f5a7dd596cb048f0edde"
+    url "https://github.com/trajano/aliae/archive/refs/tags/v3.4.1.tar.gz"
+    sha256 "4565c90e61107f19c2bfcfc2efaaeb565334684f2a84c3505a9c3d09afd8fb02"
   end
 
   def install
